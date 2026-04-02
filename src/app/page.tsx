@@ -65,23 +65,23 @@ export default function LandingPage() {
       tag="Trusted Quality | Εγγυημένη Ποιότητα"
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg?_wi=1",
           imageAlt: "Dry Cleaning Shop",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg?_wi=2",
           imageAlt: "Laundry Interior",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg?_wi=3",
           imageAlt: "Modern Laundry",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg?_wi=4",
           imageAlt: "Professional Care",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg?_wi=5",
           imageAlt: "Clean Clothes",
         },
       ]}
@@ -102,7 +102,7 @@ export default function LandingPage() {
           title: "Dry Cleaning | Στεγνό Καθάρισμα",
           description: "Specialized care for delicate fabrics and high-end garments.",
           media: {
-            imageSrc: "http://img.b2bpic.net/free-vector/laundry-interior-isometric-composition_1284-20994.jpg",
+            imageSrc: "http://img.b2bpic.net/free-vector/laundry-interior-isometric-composition_1284-20994.jpg?_wi=1",
             imageAlt: "Dry Cleaning Icon",
           },
           items: [
@@ -116,7 +116,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg?_wi=6",
           imageAlt: "laundry service store front",
         },
         {
@@ -124,7 +124,7 @@ export default function LandingPage() {
           title: "Laundry Service | Υπηρεσίες Πλυντηρίου",
           description: "Fast and efficient washing for everyday wear and large items.",
           media: {
-            imageSrc: "http://img.b2bpic.net/free-vector/laundry-interior-isometric-composition_1284-20994.jpg",
+            imageSrc: "http://img.b2bpic.net/free-vector/laundry-interior-isometric-composition_1284-20994.jpg?_wi=2",
             imageAlt: "Laundry Icon",
           },
           items: [
@@ -138,7 +138,7 @@ export default function LandingPage() {
             },
           ],
           reverse: true,
-          imageSrc: "http://img.b2bpic.net/free-vector/laundry-interior-isometric-composition_1284-20994.jpg",
+          imageSrc: "http://img.b2bpic.net/free-vector/laundry-interior-isometric-composition_1284-20994.jpg?_wi=3",
           imageAlt: "laundry service icons set",
         },
         {
@@ -146,7 +146,7 @@ export default function LandingPage() {
           title: "Clothing Repairs | Επιδιορθώσεις Ρούχων",
           description: "Professional alterations and repairs to extend your garment life.",
           media: {
-            imageSrc: "http://img.b2bpic.net/free-vector/laundry-interior-isometric-composition_1284-20994.jpg",
+            imageSrc: "http://img.b2bpic.net/free-vector/laundry-interior-isometric-composition_1284-20994.jpg?_wi=4",
             imageAlt: "Repair Icon",
           },
           items: [
@@ -160,7 +160,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/lady-putting-clothes-washing-machine_23-2148387021.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/lady-putting-clothes-washing-machine_23-2148387021.jpg?_wi=1",
           imageAlt: "smiling laundry staff professional",
         },
       ]}
@@ -188,7 +188,7 @@ export default function LandingPage() {
           title: "Service Turnaround",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/lady-putting-clothes-washing-machine_23-2148387021.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/lady-putting-clothes-washing-machine_23-2148387021.jpg?_wi=2"
       mediaAnimation="slide-up"
       metricsAnimation="slide-up"
     />
@@ -208,7 +208,7 @@ export default function LandingPage() {
           price: "Expert",
           rating: 5,
           reviewCount: "20",
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg?_wi=7",
         },
         {
           id: "2",
@@ -217,7 +217,7 @@ export default function LandingPage() {
           price: "Spotless",
           rating: 5,
           reviewCount: "20",
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg?_wi=8",
         },
         {
           id: "3",
@@ -226,7 +226,7 @@ export default function LandingPage() {
           price: "Impeccable",
           rating: 5,
           reviewCount: "20",
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg?_wi=9",
         },
         {
           id: "4",
@@ -235,7 +235,7 @@ export default function LandingPage() {
           price: "Professional",
           rating: 5,
           reviewCount: "20",
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg?_wi=10",
         },
       ]}
       title="Our Work | Η Δουλειά μας"
@@ -264,7 +264,7 @@ export default function LandingPage() {
           content: "Yes, we are known for our excellent service at the best prices. | Ναι, είμαστε γνωστοί για την εξαιρετική εξυπηρέτηση στις καλύτερες τιμές.",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/lady-putting-clothes-washing-machine_23-2148387021.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/lady-putting-clothes-washing-machine_23-2148387021.jpg?_wi=3"
       title="Frequently Asked Questions | Συχνές Ερωτήσεις"
       description="Common answers to your cleaning needs."
       faqsAnimation="slide-up"
