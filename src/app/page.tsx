@@ -10,7 +10,7 @@ import HeroSplitDualMedia from '@/components/sections/hero/HeroSplitDualMedia';
 import MetricSplitMediaAbout from '@/components/sections/about/MetricSplitMediaAbout';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import ProductCardTwo from '@/components/sections/product/ProductCardTwo';
-import { Award, CheckCircle, Facebook, Instagram, Sparkles, Zap } from "lucide-react";
+import { Award, CheckCircle, Facebook, Instagram, Sparkles, Zap, Scissors, Shirt, Truck, Diamond } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -67,26 +67,27 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          id: "1",          title: "Dry Cleaning | Στεγνό Καθάρισμα",          description: "Specialized care for delicate fabrics and high-end garments.",          media: { imageSrc: "http://img.b2bpic.net/free-vector/laundry-interior-isometric-composition_1284-20994.jpg?_wi=1", imageAlt: "Dry Cleaning Icon" },
+          id: "1",          title: "Essential Care",          description: "Clothing alterations, repairs, and special care fabric cleaning.",          media: { imageSrc: "http://img.b2bpic.net/free-vector/laundry-interior-isometric-composition_1284-20994.jpg?_wi=1", imageAlt: "Repair Icon" },
           items: [
-            { icon: Sparkles, text: "Gentle on Fabrics" },
-            { icon: CheckCircle, text: "Stain Removal Specialist" },
+            { icon: Scissors, text: "Clothing Alterations & Repairs" },
+            { icon: Shirt, text: "Special Care Fabric Cleaning" },
           ],
           reverse: false
         },
         {
-          id: "2",          title: "Laundry Service | Υπηρεσίες Πλυντηρίου",          description: "Fast and efficient washing for everyday wear and large items.",          media: { imageSrc: "http://img.b2bpic.net/free-vector/laundry-interior-isometric-composition_1284-20994.jpg?_wi=2", imageAlt: "Laundry Icon" },
+          id: "2",          title: "Laundry Solutions",          description: "Pick up, wash and fold, plus expert cleaning for delicate items.",          media: { imageSrc: "http://img.b2bpic.net/free-vector/laundry-interior-isometric-composition_1284-20994.jpg?_wi=2", imageAlt: "Laundry Icon" },
           items: [
-            { icon: Zap, text: "Quick Turnaround" },
-            { icon: CheckCircle, text: "Professional Folding" },
+            { icon: Truck, text: "Laundry Pick Up & Delivery" },
+            { icon: Zap, text: "Laundry Wash and Fold" },
           ],
           reverse: true
         },
         {
-          id: "3",          title: "Clothing Repairs | Επιδιορθώσεις Ρούχων",          description: "Professional alterations and repairs to extend your garment life.",          media: { imageSrc: "http://img.b2bpic.net/free-vector/laundry-interior-isometric-composition_1284-20994.jpg?_wi=3", imageAlt: "Repair Icon" },
+          id: "3",          title: "Premium Care",          description: "Leather/suede cleaning, quilt care, and wedding gown preservation.",          media: { imageSrc: "http://img.b2bpic.net/free-vector/laundry-interior-isometric-composition_1284-20994.jpg?_wi=3", imageAlt: "Premium Icon" },
           items: [
-            { icon: Award, text: "Expert Tailoring" },
-            { icon: CheckCircle, text: "Precision Finishing" },
+            { icon: Sparkles, text: "Leather and Suede Cleaning" },
+            { icon: Diamond, text: "Wedding Gown Preservation" },
+            { icon: CheckCircle, text: "Quilt Cleaning" },
           ],
           reverse: false
         }
