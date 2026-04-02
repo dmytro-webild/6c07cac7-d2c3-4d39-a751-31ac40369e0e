@@ -30,26 +30,11 @@ export default function LandingPage() {
   <div id="nav" data-section="nav">
       <NavbarStyleApple
       navItems={[
-        {
-          name: "Home",
-          id: "home",
-        },
-        {
-          name: "Services",
-          id: "services",
-        },
-        {
-          name: "Why Us",
-          id: "why-us",
-        },
-        {
-          name: "FAQ",
-          id: "faq",
-        },
-        {
-          name: "Contact",
-          id: "contact",
-        },
+        { name: "Home", id: "home" },
+        { name: "Services", id: "services" },
+        { name: "Why Us", id: "why-us" },
+        { name: "FAQ", id: "faq" },
+        { name: "Contact", id: "contact" },
       ]}
       brandName="Clean Clean"
     />
@@ -57,33 +42,17 @@ export default function LandingPage() {
 
   <div id="home" data-section="home">
       <HeroSplitDualMedia
-      background={{
-        variant: "gradient-bars",
-      }}
+      background={{ variant: "gradient-bars" }}
       title="Professional Laundry & Dry Cleaning Services | Υπηρεσίες Καθαρισμού & Πλυντηρίου"
       description="Providing impeccable cleaning, care, and repairs for your clothes and blankets in Perea. | Παρέχουμε άψογο καθαρισμό, φροντίδα και επιδιορθώσεις για τα ρούχα και τις κουβέρτες σας στην Περαία."
       tag="Trusted Quality | Εγγυημένη Ποιότητα"
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg?_wi=1",
-          imageAlt: "Dry Cleaning Shop",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg",          imageAlt: "Dry Cleaning Shop"
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg?_wi=2",
-          imageAlt: "Laundry Interior",
-        },
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg?_wi=3",
-          imageAlt: "Modern Laundry",
-        },
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg?_wi=4",
-          imageAlt: "Professional Care",
-        },
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg?_wi=5",
-          imageAlt: "Clean Clothes",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg",          imageAlt: "Laundry Interior"
+        }
       ]}
       mediaAnimation="slide-up"
       rating={5}
@@ -98,71 +67,29 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          id: "1",
-          title: "Dry Cleaning | Στεγνό Καθάρισμα",
-          description: "Specialized care for delicate fabrics and high-end garments.",
-          media: {
-            imageSrc: "http://img.b2bpic.net/free-vector/laundry-interior-isometric-composition_1284-20994.jpg?_wi=1",
-            imageAlt: "Dry Cleaning Icon",
-          },
+          id: "1",          title: "Dry Cleaning | Στεγνό Καθάρισμα",          description: "Specialized care for delicate fabrics and high-end garments.",          media: { imageSrc: "http://img.b2bpic.net/free-vector/laundry-interior-isometric-composition_1284-20994.jpg", imageAlt: "Dry Cleaning Icon" },
           items: [
-            {
-              icon: Sparkles,
-              text: "Gentle on Fabrics",
-            },
-            {
-              icon: CheckCircle,
-              text: "Stain Removal Specialist",
-            },
+            { icon: Sparkles, text: "Gentle on Fabrics" },
+            { icon: CheckCircle, text: "Stain Removal Specialist" },
           ],
-          reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg?_wi=6",
-          imageAlt: "laundry service store front",
+          reverse: false
         },
         {
-          id: "2",
-          title: "Laundry Service | Υπηρεσίες Πλυντηρίου",
-          description: "Fast and efficient washing for everyday wear and large items.",
-          media: {
-            imageSrc: "http://img.b2bpic.net/free-vector/laundry-interior-isometric-composition_1284-20994.jpg?_wi=2",
-            imageAlt: "Laundry Icon",
-          },
+          id: "2",          title: "Laundry Service | Υπηρεσίες Πλυντηρίου",          description: "Fast and efficient washing for everyday wear and large items.",          media: { imageSrc: "http://img.b2bpic.net/free-vector/laundry-interior-isometric-composition_1284-20994.jpg", imageAlt: "Laundry Icon" },
           items: [
-            {
-              icon: Zap,
-              text: "Quick Turnaround",
-            },
-            {
-              icon: CheckCircle,
-              text: "Professional Folding",
-            },
+            { icon: Zap, text: "Quick Turnaround" },
+            { icon: CheckCircle, text: "Professional Folding" },
           ],
-          reverse: true,
-          imageSrc: "http://img.b2bpic.net/free-vector/laundry-interior-isometric-composition_1284-20994.jpg?_wi=3",
-          imageAlt: "laundry service icons set",
+          reverse: true
         },
         {
-          id: "3",
-          title: "Clothing Repairs | Επιδιορθώσεις Ρούχων",
-          description: "Professional alterations and repairs to extend your garment life.",
-          media: {
-            imageSrc: "http://img.b2bpic.net/free-vector/laundry-interior-isometric-composition_1284-20994.jpg?_wi=4",
-            imageAlt: "Repair Icon",
-          },
+          id: "3",          title: "Clothing Repairs | Επιδιορθώσεις Ρούχων",          description: "Professional alterations and repairs to extend your garment life.",          media: { imageSrc: "http://img.b2bpic.net/free-vector/laundry-interior-isometric-composition_1284-20994.jpg", imageAlt: "Repair Icon" },
           items: [
-            {
-              icon: Award,
-              text: "Expert Tailoring",
-            },
-            {
-              icon: CheckCircle,
-              text: "Precision Finishing",
-            },
+            { icon: Award, text: "Expert Tailoring" },
+            { icon: CheckCircle, text: "Precision Finishing" },
           ],
-          reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/lady-putting-clothes-washing-machine_23-2148387021.jpg?_wi=1",
-          imageAlt: "smiling laundry staff professional",
-        },
+          reverse: false
+        }
       ]}
       title="Our Services | Οι Υπηρεσίες μας"
       description="Comprehensive garment and textile care solutions."
@@ -175,20 +102,11 @@ export default function LandingPage() {
       title="Why Choose Clean Clean | Γιατί να μας Επιλέξετε"
       description="We treat every garment with the care it deserves, serving the Perea community with a smile."
       metrics={[
-        {
-          value: "5.0",
-          title: "Star Rating",
-        },
-        {
-          value: "20+",
-          title: "Happy Reviews",
-        },
-        {
-          value: "Fast",
-          title: "Service Turnaround",
-        },
+        { value: "5.0", title: "Star Rating" },
+        { value: "20+", title: "Happy Reviews" },
+        { value: "Fast", title: "Service Turnaround" },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/lady-putting-clothes-washing-machine_23-2148387021.jpg?_wi=2"
+      imageSrc="http://img.b2bpic.net/free-photo/lady-putting-clothes-washing-machine_23-2148387021.jpg"
       mediaAnimation="slide-up"
       metricsAnimation="slide-up"
     />
@@ -202,41 +120,17 @@ export default function LandingPage() {
       useInvertedBackground={false}
       products={[
         {
-          id: "1",
-          brand: "Cleaning",
-          name: "Textile Care",
-          price: "Expert",
-          rating: 5,
-          reviewCount: "20",
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg?_wi=7",
-        },
+          id: "1",          brand: "Cleaning",          name: "Textile Care",          price: "Expert",          rating: 5,
+          reviewCount: "20",          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg"},
         {
-          id: "2",
-          brand: "Cleaning",
-          name: "Blankets",
-          price: "Spotless",
-          rating: 5,
-          reviewCount: "20",
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg?_wi=8",
-        },
+          id: "2",          brand: "Cleaning",          name: "Blankets",          price: "Spotless",          rating: 5,
+          reviewCount: "20",          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg"},
         {
-          id: "3",
-          brand: "Cleaning",
-          name: "Garments",
-          price: "Impeccable",
-          rating: 5,
-          reviewCount: "20",
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg?_wi=9",
-        },
+          id: "3",          brand: "Cleaning",          name: "Garments",          price: "Impeccable",          rating: 5,
+          reviewCount: "20",          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg"},
         {
-          id: "4",
-          brand: "Cleaning",
-          name: "Repairs",
-          price: "Professional",
-          rating: 5,
-          reviewCount: "20",
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg?_wi=10",
-        },
+          id: "4",          brand: "Cleaning",          name: "Repairs",          price: "Professional",          rating: 5,
+          reviewCount: "20",          imageSrc: "http://img.b2bpic.net/free-photo/woman-buying-clothes_1098-21955.jpg"},
       ]}
       title="Our Work | Η Δουλειά μας"
       description="Impeccable quality in every stitch and wash."
@@ -249,22 +143,13 @@ export default function LandingPage() {
       useInvertedBackground={false}
       faqs={[
         {
-          id: "1",
-          title: "How fast is your service? | Πόσο γρήγορη είναι η υπηρεσία σας;",
-          content: "We offer prompt and immediate service for your convenience. | Προσφέρουμε άμεση εξυπηρέτηση για την άνεσή σας.",
-        },
+          id: "1",          title: "How fast is your service? | Πόσο γρήγορη είναι η υπηρεσία σας;",          content: "We offer prompt and immediate service for your convenience. | Προσφέρουμε άμεση εξυπηρέτηση για την άνεσή σας."},
         {
-          id: "2",
-          title: "Do you provide repairs? | Κάνετε επιδιορθώσεις;",
-          content: "Yes, we offer professional garment repairs alongside our cleaning services. | Ναι, προσφέρουμε επαγγελματικές επιδιορθώσεις ρούχων μαζί με τις υπηρεσίες καθαρισμού.",
-        },
+          id: "2",          title: "Do you provide repairs? | Κάνετε επιδιορθώσεις;",          content: "Yes, we offer professional garment repairs alongside our cleaning services. | Ναι, προσφέρουμε επαγγελματικές επιδιορθώσεις ρούχων μαζί με τις υπηρεσίες καθαρισμού."},
         {
-          id: "3",
-          title: "Are you economical? | Είναι οικονομικές οι τιμές;",
-          content: "Yes, we are known for our excellent service at the best prices. | Ναι, είμαστε γνωστοί για την εξαιρετική εξυπηρέτηση στις καλύτερες τιμές.",
-        },
+          id: "3",          title: "Are you economical? | Είναι οικονομικές οι τιμές;",          content: "Yes, we are known for our excellent service at the best prices. | Ναι, είμαστε γνωστοί για την εξαιρετική εξυπηρέτηση στις καλύτερες τιμές."},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/lady-putting-clothes-washing-machine_23-2148387021.jpg?_wi=3"
+      imageSrc="http://img.b2bpic.net/free-photo/lady-putting-clothes-washing-machine_23-2148387021.jpg"
       title="Frequently Asked Questions | Συχνές Ερωτήσεις"
       description="Common answers to your cleaning needs."
       faqsAnimation="slide-up"
@@ -274,9 +159,7 @@ export default function LandingPage() {
   <div id="contact" data-section="contact">
       <ContactSplit
       useInvertedBackground={false}
-      background={{
-        variant: "plain",
-      }}
+      background={{ variant: "plain" }}
       tag="Get in Touch | Επικοινωνία"
       title="Visit Us Today | Επισκεφθείτε μας Σήμερα"
       description="Solonos 2, Perea. We look forward to cleaning your clothes! | Σόλωνος 2, Περαία. Ανυπομονούμε να καθαρίσουμε τα ρούχα σας!"
@@ -290,16 +173,8 @@ export default function LandingPage() {
       logoText="Clean Clean"
       copyrightText="© 2025 | Clean Clean Laundry"
       socialLinks={[
-        {
-          icon: Facebook,
-          href: "#",
-          ariaLabel: "Facebook",
-        },
-        {
-          icon: Instagram,
-          href: "#",
-          ariaLabel: "Instagram",
-        },
+        { icon: Facebook, href: "#", ariaLabel: "Facebook" },
+        { icon: Instagram, href: "#", ariaLabel: "Instagram" },
       ]}
     />
   </div>
